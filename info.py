@@ -20,8 +20,8 @@ def is_enabled(value, default):
 # Bot information *
 SESSION = environ.get('SESSION', 'Media_search')
 API_ID = int(environ['28382891'])
-API_HASH = environ['8043f3a3548a6d3193341a706b9cff58']
-BOT_TOKEN = environ['9259392071:AAHA46wsdiUSTvl3PU6tbtNRPTJbw32V9g0']
+API_HASH = environ['']
+BOT_TOKEN = environ['']
 
 # Bot settings
 CACHE_TIME = int(environ.get('CACHE_TIME', 300))
@@ -30,18 +30,18 @@ PICS = (environ.get('PICS', 'https://telegra.ph/file/7e56d907542396289fee4.jpg h
 PRIME_LOGO = (environ.get('PRIME_LOGO', 'https://telegra.ph/file/ca18e2c794f4ea1c3135b.jpg'))
 
 # Admins, Channels & Users *
-ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('-1002930958521', '').split()]
+ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('', '').split()]
 CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('-1003910133899', '0').split()]
 auth_users = [int(user) if id_pattern.search(user) else user for user in environ.get('AUTH_USERS', '').split()]
 AUTH_USERS = (auth_users + ADMINS) if auth_users else []
-auth_channel = environ.get('-1004346529027')
+auth_channel = environ.get('')
 auth_grp = environ.get('AUTH_GROUP')
 AUTH_CHANNEL = int(auth_channel) if auth_channel and id_pattern.search(auth_channel) else None
 AUTH_GROUPS = [int(ch) for ch in auth_grp.split()] if auth_grp else None
 
 # MongoDB information *
 DATABASE_URI = environ.get('mongodb+srv://cinemaghar_admin:apurba7047035349@cinemaghardb.9pwwmq8.mongodb.net/', "")
-DATABASE_NAME = environ.get('DATABASE_NAME', "CinemaghaDB")
+DATABASE_NAME = environ.get('DATABASE_NAME', "")
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'Telegram_files')
 
 # LOG CHANNELS *
